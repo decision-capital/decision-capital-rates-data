@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "benchmarks": {
     "2Y": {
-      "yield": 4.71,
-      "change_bp": 4.0
+      "yield": 4.81,
+      "change_bp": 10.0
     },
     "5Y": {
-      "yield": 4.73,
-      "change_bp": 7.0
+      "yield": 4.82,
+      "change_bp": 9.0
     },
     "10Y": {
-      "yield": 4.9,
-      "change_bp": 6.0
+      "yield": 4.99,
+      "change_bp": 9.0
     },
     "30Y": {
-      "yield": 5.3,
-      "change_bp": 6.0
+      "yield": 5.38,
+      "change_bp": 8.0
     }
   },
   "spreads": {
-    "2s10s_bp": 19.0,
-    "2s10s_change_bp": 2.0,
-    "5s30s_bp": 57.0,
+    "2s10s_bp": 18.0,
+    "2s10s_change_bp": -1.0,
+    "5s30s_bp": 56.0,
     "5s30s_change_bp": -1.0,
-    "2s30s_bp": 59.0,
-    "2s30s_change_bp": 2.0
+    "2s30s_bp": 57.0,
+    "2s30s_change_bp": -2.0
   },
   "curve": [
     {
       "tenor": "1M",
-      "yield": 4.3
+      "yield": 4.31
     },
     {
       "tenor": "1.5M",
@@ -37,64 +37,54 @@
     },
     {
       "tenor": "2M",
-      "yield": 4.4
+      "yield": 4.44
     },
     {
       "tenor": "3M",
-      "yield": 4.39
+      "yield": 4.4
     },
     {
       "tenor": "4M",
-      "yield": 4.5
+      "yield": 4.52
     },
     {
       "tenor": "6M",
-      "yield": 4.58
+      "yield": 4.6
     },
     {
       "tenor": "1Y",
-      "yield": 4.69
-    },
-    {
-      "tenor": "2Y",
-      "yield": 4.71
-    },
-    {
-      "tenor": "3Y",
-      "yield": 4.7
-    },
-    {
-      "tenor": "5Y",
       "yield": 4.73
     },
     {
+      "tenor": "2Y",
+      "yield": 4.81
+    },
+    {
+      "tenor": "3Y",
+      "yield": 4.81
+    },
+    {
+      "tenor": "5Y",
+      "yield": 4.82
+    },
+    {
       "tenor": "7Y",
-      "yield": 4.8
+      "yield": 4.89
     },
     {
       "tenor": "10Y",
-      "yield": 4.9
+      "yield": 4.99
     },
     {
       "tenor": "20Y",
-      "yield": 5.33
+      "yield": 5.41
     },
     {
       "tenor": "30Y",
-      "yield": 5.3
+      "yield": 5.38
     }
   ],
   "history": [
-    {
-      "date": "2024-12-16",
-      "2Y": 4.25,
-      "5Y": 4.25,
-      "10Y": 4.39,
-      "30Y": 4.6,
-      "2s10s_bp": 14.0,
-      "5s30s_bp": 35.0,
-      "2s30s_bp": 35.0
-    },
     {
       "date": "2024-12-17",
       "2Y": 4.25,
@@ -5084,6 +5074,16 @@
       "2s10s_bp": 19.0,
       "5s30s_bp": 57.0,
       "2s30s_bp": 59.0
+    },
+    {
+      "date": "2026-12-17",
+      "2Y": 4.81,
+      "5Y": 4.82,
+      "10Y": 4.99,
+      "30Y": 5.38,
+      "2s10s_bp": 18.0,
+      "5s30s_bp": 56.0,
+      "2s30s_bp": 57.0
     }
   ]
 }
