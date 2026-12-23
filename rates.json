@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "benchmarks": {
     "2Y": {
-      "yield": 4.86,
-      "change_bp": 5.0
+      "yield": 4.85,
+      "change_bp": -1.0
     },
     "5Y": {
       "yield": 4.86,
-      "change_bp": 4.0
+      "change_bp": 0.0
     },
     "10Y": {
       "yield": 5.02,
-      "change_bp": 4.0
+      "change_bp": 0.0
     },
     "30Y": {
       "yield": 5.41,
-      "change_bp": 4.0
+      "change_bp": 0.0
     }
   },
   "spreads": {
-    "2s10s_bp": 16.0,
-    "2s10s_change_bp": -1.0,
+    "2s10s_bp": 17.0,
+    "2s10s_change_bp": 1.0,
     "5s30s_bp": 55.0,
     "5s30s_change_bp": 0.0,
-    "2s30s_bp": 55.0,
-    "2s30s_change_bp": -1.0
+    "2s30s_bp": 56.0,
+    "2s30s_change_bp": 1.0
   },
   "curve": [
     {
       "tenor": "1M",
-      "yield": 4.31
+      "yield": 4.34
     },
     {
       "tenor": "1.5M",
-      "yield": 4.38
+      "yield": 4.41
     },
     {
       "tenor": "2M",
@@ -45,7 +45,7 @@
     },
     {
       "tenor": "4M",
-      "yield": 4.54
+      "yield": 4.55
     },
     {
       "tenor": "6M",
@@ -53,15 +53,15 @@
     },
     {
       "tenor": "1Y",
-      "yield": 4.76
+      "yield": 4.74
     },
     {
       "tenor": "2Y",
-      "yield": 4.86
+      "yield": 4.85
     },
     {
       "tenor": "3Y",
-      "yield": 4.86
+      "yield": 4.85
     },
     {
       "tenor": "5Y",
@@ -69,7 +69,7 @@
     },
     {
       "tenor": "7Y",
-      "yield": 4.93
+      "yield": 4.92
     },
     {
       "tenor": "10Y",
@@ -85,16 +85,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2024-12-19",
-      "2Y": 4.32,
-      "5Y": 4.43,
-      "10Y": 4.57,
-      "30Y": 4.74,
-      "2s10s_bp": 25.0,
-      "5s30s_bp": 31.0,
-      "2s30s_bp": 42.0
-    },
     {
       "date": "2024-12-20",
       "2Y": 4.3,
@@ -5084,6 +5074,16 @@
       "2s10s_bp": 16.0,
       "5s30s_bp": 55.0,
       "2s30s_bp": 55.0
+    },
+    {
+      "date": "2026-12-22",
+      "2Y": 4.85,
+      "5Y": 4.86,
+      "10Y": 5.02,
+      "30Y": 5.41,
+      "2s10s_bp": 17.0,
+      "5s30s_bp": 55.0,
+      "2s30s_bp": 56.0
     }
   ]
 }
