@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-23",
-  "source_sha256": "aafc0c4de157c5318d3af68ba0ace6897c8affb17654eafd084f56fbb646b780",
+  "as_of": "2026-12-24",
+  "source_sha256": "5d7d1fc7eec91bd3a2bf7ebece1f10edc7a4456230fe926098b8f4a01016d87f",
   "source": "Decision Capital rates.json / U.S. Treasury",
   "units": "basis_points",
   "methodology": {
@@ -11,68 +11,68 @@
   },
   "metrics": {
     "2s10s": {
-      "value_bp": 17.0,
+      "value_bp": 19.0,
       "statistics": {
         "20": {
-          "mean_bp": 19.2,
-          "std_bp": 3.8419,
-          "z_score": -0.5726,
-          "percentile": 32.5,
+          "mean_bp": 18.65,
+          "std_bp": 3.2905,
+          "z_score": 0.1064,
+          "percentile": 60.0,
           "observations": 20
         },
         "60": {
-          "mean_bp": 29.9167,
-          "std_bp": 9.6165,
-          "z_score": -1.3432,
-          "percentile": 10.83,
+          "mean_bp": 29.6,
+          "std_bp": 9.7232,
+          "z_score": -1.0902,
+          "percentile": 20.0,
           "observations": 60
         },
         "125": {
-          "mean_bp": 34.56,
-          "std_bp": 9.7039,
-          "z_score": -1.8096,
-          "percentile": 5.2,
+          "mean_bp": 34.456,
+          "std_bp": 9.8212,
+          "z_score": -1.5737,
+          "percentile": 9.6,
           "observations": 125
         },
         "252": {
-          "mean_bp": 45.0873,
-          "std_bp": 14.6087,
-          "z_score": -1.9226,
-          "percentile": 2.58,
+          "mean_bp": 44.8849,
+          "std_bp": 14.6431,
+          "z_score": -1.7677,
+          "percentile": 4.76,
           "observations": 252
         }
       },
       "history_count": 499
     },
     "5s30s": {
-      "value_bp": 55.0,
+      "value_bp": 57.0,
       "statistics": {
         "20": {
-          "mean_bp": 54.65,
-          "std_bp": 2.8684,
-          "z_score": 0.122,
-          "percentile": 60.0,
+          "mean_bp": 54.35,
+          "std_bp": 2.4754,
+          "z_score": 1.0705,
+          "percentile": 82.5,
           "observations": 20
         },
         "60": {
-          "mean_bp": 54.8667,
-          "std_bp": 4.2562,
-          "z_score": 0.0313,
-          "percentile": 56.67,
+          "mean_bp": 54.9333,
+          "std_bp": 4.2264,
+          "z_score": 0.489,
+          "percentile": 68.33,
           "observations": 60
         },
         "125": {
-          "mean_bp": 64.624,
-          "std_bp": 13.2028,
-          "z_score": -0.7289,
-          "percentile": 34.4,
+          "mean_bp": 64.512,
+          "std_bp": 13.2246,
+          "z_score": -0.568,
+          "percentile": 41.2,
           "observations": 125
         },
         "252": {
-          "mean_bp": 81.1071,
-          "std_bp": 20.6078,
-          "z_score": -1.2669,
-          "percentile": 17.06,
+          "mean_bp": 80.881,
+          "std_bp": 20.5803,
+          "z_score": -1.1604,
+          "percentile": 20.44,
           "observations": 252
         }
       },
@@ -89,92 +89,92 @@
           "observations": 20
         },
         "60": {
-          "mean_bp": 35.8667,
-          "std_bp": 2.8371,
-          "z_score": 1.1044,
-          "percentile": 85.0,
+          "mean_bp": 35.9833,
+          "std_bp": 2.8195,
+          "z_score": 1.0699,
+          "percentile": 84.17,
           "observations": 60
         },
         "125": {
-          "mean_bp": 42.232,
-          "std_bp": 8.184,
-          "z_score": -0.3949,
-          "percentile": 48.4,
+          "mean_bp": 42.184,
+          "std_bp": 8.1852,
+          "z_score": -0.389,
+          "percentile": 48.8,
           "observations": 125
         },
         "252": {
-          "mean_bp": 50.5794,
-          "std_bp": 10.9108,
-          "z_score": -1.0613,
-          "percentile": 24.01,
+          "mean_bp": 50.4722,
+          "std_bp": 10.8914,
+          "z_score": -1.0533,
+          "percentile": 24.21,
           "observations": 252
         }
       },
       "history_count": 499
     },
     "2s5s10s": {
-      "value_bp": -5.375,
+      "value_bp": -6.125,
       "statistics": {
         "20": {
-          "mean_bp": -4.85,
-          "std_bp": 1.425,
-          "z_score": -0.3684,
-          "percentile": 35.0,
+          "mean_bp": -4.8937,
+          "std_bp": 1.427,
+          "z_score": -0.8628,
+          "percentile": 15.0,
           "observations": 20
         },
         "60": {
-          "mean_bp": -0.3021,
-          "std_bp": 3.959,
-          "z_score": -1.2814,
-          "percentile": 11.67,
+          "mean_bp": -0.45,
+          "std_bp": 3.9799,
+          "z_score": -1.4259,
+          "percentile": 5.0,
           "observations": 60
         },
         "125": {
-          "mean_bp": -0.792,
-          "std_bp": 3.4331,
-          "z_score": -1.3349,
-          "percentile": 9.6,
+          "mean_bp": -0.793,
+          "std_bp": 3.4345,
+          "z_score": -1.5525,
+          "percentile": 4.8,
           "observations": 125
         },
         "252": {
-          "mean_bp": -2.3482,
-          "std_bp": 3.376,
-          "z_score": -0.8966,
-          "percentile": 23.41,
+          "mean_bp": -2.3557,
+          "std_bp": 3.3806,
+          "z_score": -1.115,
+          "percentile": 13.49,
           "observations": 252
         }
       },
       "history_count": 499
     },
     "5s10s30s": {
-      "value_bp": 5.0,
+      "value_bp": 6.6,
       "statistics": {
         "20": {
-          "mean_bp": 5.92,
-          "std_bp": 1.4204,
-          "z_score": -0.6477,
-          "percentile": 22.5,
+          "mean_bp": 5.68,
+          "std_bp": 1.1179,
+          "z_score": 0.823,
+          "percentile": 87.5,
           "observations": 20
         },
         "60": {
-          "mean_bp": 8.0267,
-          "std_bp": 2.1644,
-          "z_score": -1.3984,
-          "percentile": 7.5,
+          "mean_bp": 7.9633,
+          "std_bp": 2.1962,
+          "z_score": -0.6208,
+          "percentile": 33.33,
           "observations": 60
         },
         "125": {
-          "mean_bp": 9.4672,
-          "std_bp": 2.89,
-          "z_score": -1.5458,
-          "percentile": 6.0,
+          "mean_bp": 9.4256,
+          "std_bp": 2.9164,
+          "z_score": -0.9689,
+          "percentile": 23.6,
           "observations": 125
         },
         "252": {
-          "mean_bp": 14.3063,
-          "std_bp": 5.8907,
-          "z_score": -1.5798,
-          "percentile": 2.98,
+          "mean_bp": 14.2325,
+          "std_bp": 5.8903,
+          "z_score": -1.2958,
+          "percentile": 11.71,
           "observations": 252
         }
       },
