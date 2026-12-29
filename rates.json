@@ -1,47 +1,47 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "benchmarks": {
     "2Y": {
       "yield": 4.85,
-      "change_bp": -1.0
+      "change_bp": 0.0
     },
     "5Y": {
-      "yield": 4.86,
-      "change_bp": -1.0
+      "yield": 4.87,
+      "change_bp": 1.0
     },
     "10Y": {
       "yield": 5.04,
-      "change_bp": 1.0
+      "change_bp": 0.0
     },
     "30Y": {
-      "yield": 5.43,
+      "yield": 5.44,
       "change_bp": 1.0
     }
   },
   "spreads": {
     "2s10s_bp": 19.0,
-    "2s10s_change_bp": 2.0,
+    "2s10s_change_bp": 0.0,
     "5s30s_bp": 57.0,
-    "5s30s_change_bp": 2.0,
-    "2s30s_bp": 58.0,
-    "2s30s_change_bp": 2.0
+    "5s30s_change_bp": 0.0,
+    "2s30s_bp": 59.0,
+    "2s30s_change_bp": 1.0
   },
   "curve": [
     {
       "tenor": "1M",
-      "yield": 4.35
+      "yield": 4.36
     },
     {
       "tenor": "1.5M",
-      "yield": 4.44
+      "yield": 4.45
     },
     {
       "tenor": "2M",
-      "yield": 4.48
+      "yield": 4.49
     },
     {
       "tenor": "3M",
-      "yield": 4.46
+      "yield": 4.5
     },
     {
       "tenor": "4M",
@@ -49,11 +49,11 @@
     },
     {
       "tenor": "6M",
-      "yield": 4.66
+      "yield": 4.64
     },
     {
       "tenor": "1Y",
-      "yield": 4.77
+      "yield": 4.75
     },
     {
       "tenor": "2Y",
@@ -65,11 +65,11 @@
     },
     {
       "tenor": "5Y",
-      "yield": 4.86
+      "yield": 4.87
     },
     {
       "tenor": "7Y",
-      "yield": 4.93
+      "yield": 4.94
     },
     {
       "tenor": "10Y",
@@ -77,24 +77,14 @@
     },
     {
       "tenor": "20Y",
-      "yield": 5.46
+      "yield": 5.47
     },
     {
       "tenor": "30Y",
-      "yield": 5.43
+      "yield": 5.44
     }
   ],
   "history": [
-    {
-      "date": "2024-12-24",
-      "2Y": 4.29,
-      "5Y": 4.43,
-      "10Y": 4.59,
-      "30Y": 4.76,
-      "2s10s_bp": 30.0,
-      "5s30s_bp": 33.0,
-      "2s30s_bp": 47.0
-    },
     {
       "date": "2024-12-26",
       "2Y": 4.3,
@@ -5084,6 +5074,16 @@
       "2s10s_bp": 19.0,
       "5s30s_bp": 57.0,
       "2s30s_bp": 58.0
+    },
+    {
+      "date": "2026-12-28",
+      "2Y": 4.85,
+      "5Y": 4.87,
+      "10Y": 5.04,
+      "30Y": 5.44,
+      "2s10s_bp": 19.0,
+      "5s30s_bp": 57.0,
+      "2s30s_bp": 59.0
     }
   ]
 }
